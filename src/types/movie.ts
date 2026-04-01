@@ -7,9 +7,3 @@ export interface Movie {
   release_date: string;
   vote_average: number;
 }
-
-export interface FetchMoviesResponse {
-  results: Movie[];
-  page: number;
-  total_pages: number;
-}
